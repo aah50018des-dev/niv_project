@@ -35,7 +35,7 @@ class _MyHomePageState extends State<MyHomePage> {
 
   void _sent() {
     setState(() {
-      con2 = con1;
+      con2.text = con1.text;
     });
   }
 
